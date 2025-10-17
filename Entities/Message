@@ -1,0 +1,32 @@
+{
+  "name": "Message",
+  "type": "object",
+  "properties": {
+    "sender_id": {
+      "type": "string",
+      "description": "User sending the message"
+    },
+    "receiver_id": {
+      "type": "string",
+      "description": "User receiving the message"
+    },
+    "content": {
+      "type": "string",
+      "description": "Message content"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Related session (optional)"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether message has been read"
+    }
+  },
+  "required": [
+    "sender_id",
+    "receiver_id",
+    "content"
+  ]
+}

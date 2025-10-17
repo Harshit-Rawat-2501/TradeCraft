@@ -1,0 +1,76 @@
+{
+  "name": "Session",
+  "type": "object",
+  "properties": {
+    "requester_id": {
+      "type": "string",
+      "description": "User requesting the session"
+    },
+    "provider_id": {
+      "type": "string",
+      "description": "User providing the skill"
+    },
+    "skill_id": {
+      "type": "string",
+      "description": "Skill being taught"
+    },
+    "skill_name": {
+      "type": "string",
+      "description": "Name of skill for quick reference"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "declined",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Session status"
+    },
+    "session_type": {
+      "type": "string",
+      "enum": [
+        "in-person",
+        "video",
+        "chat"
+      ],
+      "default": "video",
+      "description": "Type of session"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the session is scheduled"
+    },
+    "duration_hours": {
+      "type": "number",
+      "default": 1,
+      "description": "Session duration in hours"
+    },
+    "credits_amount": {
+      "type": "number",
+      "description": "Total credits for this session"
+    },
+    "message": {
+      "type": "string",
+      "description": "Initial message from requester"
+    },
+    "location": {
+      "type": "string",
+      "description": "Meeting location (for in-person sessions)"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "requester_id",
+    "provider_id",
+    "skill_id",
+    "skill_name"
+  ]
+}

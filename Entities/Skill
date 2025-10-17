@@ -1,0 +1,65 @@
+{
+  "name": "Skill",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User who owns this skill"
+    },
+    "skill_name": {
+      "type": "string",
+      "description": "Name of the skill"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Technology",
+        "Design",
+        "Business",
+        "Languages",
+        "Music",
+        "Arts & Crafts",
+        "Cooking",
+        "Fitness",
+        "Writing",
+        "Marketing",
+        "Photography",
+        "Other"
+      ],
+      "description": "Skill category"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "offered",
+        "needed"
+      ],
+      "description": "Whether this is a skill offered or needed"
+    },
+    "proficiency": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced",
+        "expert"
+      ],
+      "description": "Proficiency level"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the skill"
+    },
+    "hourly_credits": {
+      "type": "number",
+      "default": 1,
+      "description": "Credits per hour for this skill"
+    }
+  },
+  "required": [
+    "user_id",
+    "skill_name",
+    "category",
+    "type"
+  ]
+}

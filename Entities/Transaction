@@ -1,0 +1,42 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "from_user_id": {
+      "type": "string",
+      "description": "User sending credits"
+    },
+    "to_user_id": {
+      "type": "string",
+      "description": "User receiving credits"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Credit amount"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "session_payment",
+        "purchase",
+        "refund",
+        "bonus"
+      ],
+      "description": "Transaction type"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Related session (if applicable)"
+    },
+    "description": {
+      "type": "string",
+      "description": "Transaction description"
+    }
+  },
+  "required": [
+    "from_user_id",
+    "to_user_id",
+    "amount",
+    "type"
+  ]
+}
